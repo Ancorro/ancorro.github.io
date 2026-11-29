@@ -1,0 +1,58 @@
+{
+  "slug": "paper-reproductions",
+  "title": "Reproducing Two 2026 ML Papers from the Text Alone",
+  "status": "done",
+  "dates": "Nov 2026",
+  "order": 7,
+  "kicker": "Personal Research · Paper Reproductions",
+  "tools": "PyTorch · Hugging Face Transformers · PEFT LoRA adapters · vLLM · Qwen3 1.7B and 4B · NumPy · Matplotlib · Slurm on the OSU cluster · one RTX 3090",
+  "tags": "PyTorch · vLLM · Qwen3",
+  "blurb": "Two 2026 papers rebuilt without the authors' code: order-only distillation lifted a 1.7B model from 37.5% to 42.5% on competition math, and both softmax bugs reproduced.",
+  "long": [
+    "Two papers from 2026 whose authors released no code, rebuilt from the papers alone. Each repo's README says what reproduced and what did not.",
+    "<b>Order-only on-policy distillation.</b> On-policy distillation trains a small student model on its own sampled answers, scored by a larger teacher. The usual method, on-policy distillation (OPD), matches the teacher's top-8 token probabilities; order-only on-policy distillation (O3PD) matches only their order. I distilled Qwen3-4B into Qwen3-1.7B with rank-64 LoRA adapters, learning rate 5e-6 and batch 32 for 100 steps, then scored AIME24, AIME25 and HMMT25: 90 competition math problems, 8 samples each.",
+    "O3PD raised mean accuracy from 37.5% to 42.5% and was still rising at step 100. OPD peaked at 41.8% at step 60 and fell to 40.3%. With one training seed, the 2.2-point gap at step 100 is within sampling noise.",
+    "<b>A fix for softmax and cross-entropy.</b> The paper names two numerical bugs. Past a precision cliff the correct class's gradient rounds to exactly zero, and a student that starts as an exact copy of its teacher still drifts during distillation. The PyTorch port matches the paper's worked examples exactly, and the cliffs land at 5.6, 15.9 and 36.0 in bf16, fp32 and fp64 against the paper's 5.5, 16.6 and 36.7. The loss spikes without weight decay and the distillation drift also reproduce.",
+    "<b>A PyTorch-specific finding.</b> PyTorch's fused CUDA cross-entropy computes bf16 inputs in fp32, so on a GPU its bf16 cliff sits at 15.9, not 5.5. One part did not reproduce: the paper's Table 1 accuracies. With the architecture details the paper leaves out, 2 to 3 of 5 seeds had still not generalized after 10,000 epochs under every loss."
+  ],
+  "highlights": [
+    "O3PD: 37.5% to 42.5% on 90 math problems in 100 steps; OPD peaked at 41.8% and ended at 40.3%",
+    "One training seed, 8 samples per problem: the gap at step 100 is within noise",
+    "Softmax: both bugs and all three precision cliffs reproduced; Table 1 accuracies did not",
+    "PyTorch's fused CUDA cross-entropy: bf16 cliff at 15.9, not 5.5",
+    "No weight decay, a²+b² mod 97, 5 seeds: fixed loss 93.4%; standard peaks at 80.7% and ends at 58.6%"
+  ],
+  "links": [
+    {
+      "label": "O3PD code",
+      "href": "https://github.com/Ancorro/o3pd",
+      "icon": "github"
+    },
+    {
+      "label": "Softmax code",
+      "href": "https://github.com/Ancorro/softmax-fix",
+      "icon": "github"
+    }
+  ],
+  "hero": {
+    "type": "image",
+    "src": "assets/projects/paper-reproductions/o3pd-accuracy.jpg",
+    "alt": "Line chart of mean accuracy by training step: O3PD 37.5, 38.1, 40.6, 42.5; OPD 37.5, 39.9, 41.8, 40.3 at steps 0, 20, 60, 100.",
+    "fit": "contain"
+  },
+  "gallery": [
+    {
+      "type": "image",
+      "src": "assets/projects/paper-reproductions/o3pd-accuracy.jpg",
+      "alt": "Line chart of mean accuracy by training step for O3PD and OPD.",
+      "caption": "Mean accuracy on AIME24, AIME25 and HMMT25, 90 problems with 8 samples each, as Qwen3-1.7B is distilled from Qwen3-4B. O3PD keeps rising; OPD peaks at step 60. One training seed. Chart drawn from the results table in the o3pd README."
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/paper-reproductions/slingshot-sq97.jpg",
+      "alt": "Three panels over 10,000 epochs: margin, training loss and test accuracy for the fixed and standard losses on a squared-sum task mod 97.",
+      "caption": "a²+b² mod 97 with no weight decay, 5 seeds. The standard loss (orange) stalls at a margin near 16, its training loss spikes, and its test accuracy falls from about 81% to 59%. The fixed loss (blue) keeps improving to 93%. Source: softmax-fix results/figures/fig2_sq.png."
+    }
+  ],
+  "thumb": "assets/projects/paper-reproductions/thumb.jpg"
+}
