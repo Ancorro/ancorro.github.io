@@ -24,11 +24,17 @@
   ],
   "hero": {
     "type": "image",
-    "src": "assets/projects/wec/ppo_cross.jpg",
-    "alt": "Bar chart of mean absorbed power by seed for two fixed dampers and two PPO agents, evaluated on WEC-Sim and on the state-space model",
+    "src": "assets/projects/wec/gains.jpg",
+    "alt": "Three-panel horizontal bar chart of energy gain over fixed damping across RM3 (+48.1% GRU vs +10.4% and +8.2% prior controllers), LUPA (+29.7% nominal GRU), and SubWEC (+2.25% to +2.65%).",
     "fit": "contain"
   },
   "gallery": [
+    {
+      "type": "image",
+      "src": "assets/projects/wec/gains.jpg",
+      "alt": "Horizontal bar charts of learned GRU controller gains over baseline across RM3, LUPA (spar locked) and SubWEC.",
+      "caption": "Learned GRU (gated recurrent unit) controller gains over baseline across three devices: RM3 (+48.1% vs +10.4% and +8.2% for prior controllers), LUPA nominal (+29.7%; four-case robust variant gains +22.8% nominal and stays positive in all four loss/force cases), and SubWEC (+2.25% motion-only, +2.65% with 1 s preview). Source: wec-project main report."
+    },
     {
       "type": "image",
       "src": "assets/projects/wec/ppo_cross.jpg",

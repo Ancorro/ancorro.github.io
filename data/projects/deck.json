@@ -29,26 +29,32 @@
   "hero": {
     "type": "image",
     "src": "assets/projects/deck/desktop.webp",
-    "alt": "Deck in a desktop browser: a tab column with agent sessions and script keys, a Claude chat in the middle, and the shelf on the right."
+    "alt": "Deck v0.7.0 in a desktop browser: Chat, Review, Code, Web and Board tabs across the top; scripts and multi-host sessions on the left; a streaming agent chat in the center; and the shelf with Deck files on the right."
   },
   "gallery": [
     {
       "type": "image",
       "src": "assets/projects/deck/desktop.webp",
-      "alt": "Deck on a desktop: sessions and script keys on the left, an agent chat, and the shelf.",
-      "caption": "Deck running on a personal computer: sessions and script keys on the left, agent chat in the center, shelf of saved responses on the right. Staged demo session."
+      "alt": "Deck v0.7.0 light mode on a desktop: Scripts and multi-host sessions on the left, streaming agent chat in the center, and the shelf on the right.",
+      "caption": "Deck v0.7.0 on a desktop (light mode): Chat, Review, Code, Web and Board views, multi-host sessions and scripts on the left, streaming chat with expandable thinking and tool calls in the center, and the shelf on the right."
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/deck/desktop-dark.webp",
+      "alt": "Deck v0.7.0 dark mode on a desktop showing the same multi-host session list, streaming agent chat, and shelf.",
+      "caption": "Deck v0.7.0 on a desktop in dark mode."
     },
     {
       "type": "image",
       "src": "assets/projects/deck/terminal.webp",
-      "alt": "A Claude chat on a phone with the key row and message box.",
-      "caption": "The same chat on a phone, with the key row (Esc, Tab, ^C, arrows) and the message box."
+      "alt": "A streaming agent chat on a phone with the status bar, expandable tool calls, key row (Esc, Tab) and message box.",
+      "caption": "The same chat on a phone, with the live status bar, expandable tool calls, key row and message box."
     },
     {
       "type": "image",
       "src": "assets/projects/deck/pad.webp",
-      "alt": "The phone's tab column open over a chat: running sessions, then script keys.",
-      "caption": "The phone’s tab column: running sessions at the top, one-tap keys for agents/scripts at the bottom."
+      "alt": "The phone's tab column open over a chat: Scripts at the top, followed by sessions grouped by host (MY-PC, LAPTOP, CLOUD).",
+      "caption": "The phone's tab column: one-tap scripts at the top, then live sessions grouped by host."
     }
   ],
   "thumb": "assets/projects/deck/thumb.jpg"

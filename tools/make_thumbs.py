@@ -24,7 +24,7 @@ KEEP_COLOUR = 0.5         # how much of the original colour survives the tone pa
 PICKS = {
     "rlrobots": ("g1-two-hand-box.jpg", None, 0.5, 0.5),
     "gradproposal": ("team-communication.jpg", (640, 45, 1400, 520), 0.5, 0.5),
-    "deck": ("pad.webp", (0, 0, 800, 500), 0.5, 0.5),
+    "deck": ("desktop.webp", (0, 0, 1016, 635), 0.5, 0.5),
     "wec": ("plant_comparison.jpg", (0, 30, 930, 570), 0.5, 0.5),
     "computer-use-stack": ("loop-diagram.jpg", (300, 90, 1100, 590), 0.5, 0.5),
     "honesty-small": ("lies-removed.jpg", (378, 60, 1400, 699), 0.5, 0.5),
