@@ -5,21 +5,27 @@
   "dates": "Oct 2026 – present",
   "order": 3,
   "kicker": "Personal Project · AI Agents",
-  "tools": "Python (aiohttp) · tmux · Rust (iroh peer-to-peer tunnel) · Android (Capacitor) · Claude Code, Codex, OpenCode, Pi",
+  "tools": "Python (aiohttp) · JavaScript · tmux · Rust (iroh peer-to-peer tunnel) · Go · Android (Capacitor) · Claude Code, Codex, OpenCode, Pi, Gemini (agy), ACP (Agent Client Protocol)",
   "tags": "Python · tmux · Rust",
-  "blurb": "A web app on each PC that lets a phone start, watch and message coding agents, which keep running in tmux when the phone sleeps.",
+  "blurb": "A self-hosted control panel on each PC that lets a phone or desktop start, watch and steer coding agents across hosts; v0.7.0 ships desktop, Linux and Android builds.",
   "long": [
-    "Deck runs on each of my PCs (personal computers) and gives my phone a tab per agent session, with one-tap keys for Claude Code, Codex, OpenCode, Pi and others. Each agent runs in its own tmux session, so closing the phone or losing signal never stops it.",
-    "Agents show up as a chat rather than a raw terminal, with expandable tool calls and questions turned into buttons. All my PCs join one Deck with no main host; the phone app fails over after 4 s, and chats can move between hosts mid-conversation.",
-    "The server only listens on localhost and is reached over Tailscale or a built-in peer-to-peer tunnel. New devices pair with a one-time 5-minute code approved from a paired device."
+    "Deck runs on each of my PCs (personal computers) and gives my phone or desktop browser a tab per agent session, supporting Claude Code, Codex, OpenCode, Pi, Gemini (agy) and generic ACP (Agent Client Protocol) agents. Each agent runs detached from Deck so closing the phone, losing signal or restarting Deck never stops it.",
+    "Agents show up as a streaming chat rather than a raw terminal, with expandable tool calls, native question and permission buttons, a PC (personal computer) two-chat split view, a CodeMirror 6 Code and Git diff view with worktrees, a shared agent Board, and a Skills shelf. All my PCs join one Deck with no main host; the phone app fails over after 4 s, and chats can move between hosts mid-conversation.",
+    "The server only listens on localhost and is reached over Tailscale or a built-in peer-to-peer Rust tunnel. New devices pair with a one-time 5-minute code approved from a paired device. Five tagged releases (up to v0.7.0) ship Linux, Windows desktop and signed Android APK (Android Package) builds across roughly 50k lines of code and 120 API (application programming interface) routes."
   ],
   "highlights": [
-    "Six agent types plus custom scripts, each in its own tmux session",
-    "Linked computers with no main host; the phone app fails over after 4 s",
-    "One-time 5-minute pairing codes; localhost-only server",
-    "Chats move between hosts mid-conversation"
+    "Supports Claude Code, Codex, OpenCode, Pi, Gemini (agy) and generic ACP (Agent Client Protocol) agents",
+    "Roughly 50k lines across five languages, 120 API (application programming interface) routes, 5 tagged releases (v0.7.0)",
+    "Linked PCs with no main host; 4 s phone failover and mid-conversation chat migration",
+    "Inline Code and Git diff view, shared agent Board, PC two-chat split view and localhost-only pairing"
   ],
-  "links": [{"label": "Code", "href": "https://github.com/Ancorro/deck-public", "icon": "github"}],
+  "links": [
+    {
+      "label": "Code",
+      "href": "https://github.com/Ancorro/deck",
+      "icon": "github"
+    }
+  ],
   "hero": {
     "type": "image",
     "src": "assets/projects/deck/desktop.webp",
