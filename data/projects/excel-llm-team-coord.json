@@ -1,0 +1,51 @@
+{
+  "slug": "excel-llm-team-coord",
+  "title": "Optimistic Value Tables for Decentralized LLM Team Coordination",
+  "status": "done",
+  "dates": "Nov – Dec 2026",
+  "order": 6,
+  "kicker": "Personal Research · Multi-Agent LLMs",
+  "tools": "Python · vLLM · Qwen3 (1.7B, 4B) · NumPy · EXCEL (Explicitly Coordinated Policy Iteration)",
+  "tags": "Qwen3 · vLLM · Multi-Agent",
+  "blurb": "Giving decentralized Qwen3 teams smoothed optimistic value tables lifts coordination from 52.5% to 83.0% (1.7B) and 64.5% to 83.5% zero-hint (4B); reward noise reverses raw-max failure to 93.0%.",
+  "long": [
+    "Decentralized agents in multi-equilibria games often miscoordinate when they only track average rewards, because early exploratory mismatches penalize optimal actions. Extending my reproduction of EXCEL (Explicitly Coordinated Policy Iteration, Hu et al., IJCAI 2019), I tested whether decentralized LLM (large language model) teams (Qwen3-1.7B and Qwen3-4B) can coordinate from compact value tables without shared communication.",
+    "<b>Strict anti-confound setup.</b> Three agents play an 8-action cooperative matrix game (512 joint actions, 8 optimal equilibria, 200 trials × 1,000 plays, 30,600 LLM queries per condition, 100% parse rate). Every trial independently permutes each agent's action letters A–H so models cannot cheat via shared label or row-order focal points.",
+    "<b>Smoothed optimism beats averages and unlocks zero-hint coordination at 4B.</b> Showing EXCEL's smoothed optimistic value alongside the average (opt_avg) lifted deterministic coordination from 52.5% to 83.0% on Qwen3-1.7B (guided) and from 64.5% to 83.5% on Qwen3-4B under a neutral prompt with zero coordination instruction (and 74.0%–77.5% vs 37.0%–40.0% under stochastic rewards).",
+    "<b>Stochastic symmetry-breaking reversal.</b> Raw maximum-reward tables (best_avg) broke down in deterministic games (37.5%–44.5% on 4B, below averages-only) because identical 21.0 peak rewards created multi-way ties. Adding stochastic reward noise hurt averages-only LLMs and tabular EXCEL (100% down to 66.0%), yet broke exact ties in raw maximums and lifted best_avg to 80.5% (neutral) and 93.0% (guided) on Qwen3-4B, beating tabular EXCEL (66.0%) and HYQ (hysteretic Q-learning, 21.5%)."
+  ],
+  "highlights": [
+    "200 trials × 1,000 plays across 20 LLM (large language model) conditions under per-agent random label permutations (100% parse rate)",
+    "Smoothed opt_avg vs averages-only (deterministic): 83.0% vs 52.5% on Qwen3-1.7B; 83.5% zero-hint vs 64.5% on Qwen3-4B",
+    "Raw max best_avg fails deterministically on multi-way ties (37.5%–44.5% on 4B), then jumps +43.0 to +48.5 percentage points under noise",
+    "Stochastic Qwen3-4B best_avg reached 80.5% neutral and 93.0% guided, vs 66.0% tabular EXCEL and 21.5% HYQ (hysteretic Q-learning)"
+  ],
+  "links": [
+    {
+      "label": "Code",
+      "href": "https://github.com/Ancorro/explicit-coordination",
+      "icon": "github"
+    }
+  ],
+  "hero": {
+    "type": "image",
+    "src": "assets/projects/excel-llm-team-coord/coord-rates.jpg",
+    "alt": "Two-panel bar chart of deterministic and stochastic team coordination rates with 95% Wilson confidence intervals for Qwen3-1.7B and Qwen3-4B across avg, opt_avg and best_avg tables alongside tabular EXCEL and HYQ baselines.",
+    "fit": "contain"
+  },
+  "gallery": [
+    {
+      "type": "image",
+      "src": "assets/projects/excel-llm-team-coord/coord-rates.jpg",
+      "alt": "Deterministic and stochastic team coordination rates with 95% Wilson confidence intervals across table and prompt conditions.",
+      "caption": "Final team coordination rates across 200 trials (n=3 agents, m=8 actions, 1,000 plays, per-agent label permutation) with 95% Wilson confidence intervals. Plotted from explicit-coordination results_llm_qwen3_1p7b.json and results_llm_qwen3_4b.json."
+    },
+    {
+      "type": "image",
+      "src": "assets/projects/excel-llm-team-coord/tiebreak-reversal.jpg",
+      "alt": "Slope chart comparing deterministic vs stochastic coordination rates for Qwen3-1.7B and Qwen3-4B, showing avg and tabular EXCEL dropping while best_avg rises sharply.",
+      "caption": "Stochastic symmetry-breaking reversal: reward noise degrades tabular EXCEL and averages-only LLMs, yet breaks exact ties in raw max tables and lifts Qwen3-4B best_avg from 37.5%–44.5% to 80.5%–93.0%. Source: explicit-coordination JSON logs."
+    }
+  ],
+  "thumb": "assets/projects/excel-llm-team-coord/thumb.jpg"
+}

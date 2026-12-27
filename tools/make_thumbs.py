@@ -30,6 +30,7 @@ PICKS = {
     "signed-frames": ("signed_ring.jpg", (0, 200, 1080, 875), 0.5, 0.5),
     "honesty-small": ("lies-removed.jpg", (378, 60, 1400, 699), 0.5, 0.5),
     "paper-reproductions": ("o3pd-accuracy.jpg", (440, 60, 1380, 648), 0.5, 0.5),
+    "excel-llm-team-coord": ("coord-rates.jpg", (722, 75, 1345, 565), 0.5, 0.5),
     "sinusoidal": ("battle.webp", (120, 40, 1320, 720), 0.5, 0.5),
     "style-tune": ("pipeline-diagram.jpg", (800, 84, 1400, 459), 0.5, 0.5),
     "waste": ("app.jpg", (680, 100, 1400, 550), 0.5, 0.5),
