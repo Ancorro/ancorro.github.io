@@ -7,17 +7,17 @@
   "kicker": "Personal Project · AI Agents",
   "tools": "Python (aiohttp) · JavaScript · tmux · Rust (iroh peer-to-peer tunnel) · Go · Android (Capacitor) · Claude Code, Codex, OpenCode, Pi, Gemini (agy), ACP (Agent Client Protocol)",
   "tags": "Python · tmux · Rust",
-  "blurb": "A self-hosted control panel on each PC that lets a phone or desktop start, watch and steer coding agents across hosts; v0.7.0 ships desktop, Linux and Android builds.",
+  "blurb": "A self-hosted control panel on each PC that lets a phone or desktop start, watch and steer coding agents across hosts; v0.9.0 adds plugins, custom interfaces, temporary cloud hosts and remote workspaces.",
   "long": [
     "Deck runs on each of my PCs (personal computers) and gives my phone or desktop browser a tab per agent session, supporting Claude Code, Codex, OpenCode, Pi, Gemini (agy) and generic ACP (Agent Client Protocol) agents. Each agent runs detached from Deck so closing the phone, losing signal or restarting Deck never stops it.",
-    "Agents show up as a streaming chat rather than a raw terminal, with expandable tool calls, native question and permission buttons, a PC (personal computer) two-chat split view, a CodeMirror 6 Code and Git diff view with worktrees, a shared agent Board, and a Skills shelf. All my PCs join one Deck with no main host; the phone app fails over after 4 s, and chats can move between hosts mid-conversation.",
-    "The server only listens on localhost and is reached over Tailscale or a built-in peer-to-peer Rust tunnel. New devices pair with a one-time 5-minute code approved from a paired device. Five tagged releases (up to v0.7.0) ship Linux, Windows desktop and signed Android APK (Android Package) builds across roughly 50k lines of code and 120 API (application programming interface) routes."
+    "Agents show up as a streaming chat rather than a raw terminal, with expandable tool calls, native question and permission buttons, a PC (personal computer) two-chat split view, a CodeMirror 6 Code and Git diff view with worktrees, a plugin system (including the shared agent Board and plugin web apps), agent-editable custom interfaces, and a Skills shelf. All my PCs join one Deck with no main host; the phone app fails over after 4 s, chats can move between hosts mid-conversation, and temporary cloud hosts and remote workspaces can be managed from the UI (user interface).",
+    "The server only listens on localhost and is reached over Tailscale or a built-in peer-to-peer Rust tunnel. New devices pair with a one-time 5-minute code approved from a paired device. Seven tagged releases (up to v0.9.0) ship Linux, macOS, Windows desktop and Android APK (Android Package) and AAB (Android App Bundle) builds across roughly 63k lines of code, 114 API (application programming interface) routes and 97 test files."
   ],
   "highlights": [
     "Supports Claude Code, Codex, OpenCode, Pi, Gemini (agy) and generic ACP (Agent Client Protocol) agents",
-    "Roughly 50k lines across five languages, 120 API (application programming interface) routes, 5 tagged releases (v0.7.0)",
-    "Linked PCs with no main host; 4 s phone failover and mid-conversation chat migration",
-    "Inline Code and Git diff view, shared agent Board, PC two-chat split view and localhost-only pairing"
+    "Roughly 63k lines across five languages, 114 API (application programming interface) routes, 97 test files, 7 tagged releases (v0.9.0)",
+    "Linked PCs with no main host, 4 s phone failover, temporary cloud hosts, and remote workspace sync",
+    "Plugin system, agent-editable custom interfaces, inline Code and Git diff view, and localhost-only pairing"
   ],
   "links": [
     {

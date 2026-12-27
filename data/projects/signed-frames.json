@@ -1,0 +1,51 @@
+{
+  "slug": "signed-frames",
+  "title": "How Pauli Signs Reduce Qubit Calibration for Graph States",
+  "status": "done",
+  "dates": "Dec 2026",
+  "order": 6,
+  "kicker": "Independent Research · Quantum Information",
+  "tools": "C · C++ · Python · LaTeX · Stabilizer Formalism",
+  "tags": "C / C++ · Quantum Information · Exact Search",
+  "blurb": "Knowing measurement outcome signs cuts the calibrated sites needed to identify a six-qubit ring from 4 to 3, and lowers the minimum on 3,893 of 12,111 connected graphs (32.14%).",
+  "long": [
+    "A six-qubit ring and the same ring with three added triangle edges (the 3-sun graph) have identical entanglement entropies for every subset of qubits. Yet measuring the same Pauli axis at three alternating sites gives opposite three-qubit outcome products (+1 on the ring versus −1 on the 3-sun).",
+    "This technical report compares two single-qubit calibration conventions for identifying the exact labeled graph of an ideal graph state when uncalibrated sites allow arbitrary local Clifford transformations: knowing only the three Pauli axes versus knowing both the axes and their outcome signs.",
+    "A direct proof shows that the six-qubit ring needs four calibrated sites without signs and three with signs. An exhaustive search over all 12,111 connected simple graph classes on three through eight vertices finds that knowing signs reduces the minimum calibrated set for 3,893 graphs (32.14%), saving up to three sites on eight-vertex graphs.",
+    "Two independent exact binary-arithmetic solvers (C and C++), a Burnside's lemma graph-count check, and a 64-amplitude state-vector sign check reproduce all counts deterministically with one command (make check)."
+  ],
+  "highlights": [
+    "Six-qubit ring: 4 calibrated sites without signs down to 3 with signs (distinguished by the three-qubit product +1 vs −1)",
+    "Exhaustive search across 12,111 connected graph classes (3–8 vertices): 3,893 graphs (32.14%) need fewer calibrated sites",
+    "Verified by two independent C/C++ solvers, a Burnside's lemma class count, and a 64-amplitude computational-basis check",
+    "Published paper, reproducible code, full per-graph dataset, and animation in public-research"
+  ],
+  "links": [
+    {
+      "label": "Paper",
+      "href": "https://github.com/Ancorro/public-research/blob/main/signed-frames/paper.pdf",
+      "icon": "pdf"
+    },
+    {
+      "label": "Code & Data",
+      "href": "https://github.com/Ancorro/public-research/tree/main/signed-frames",
+      "icon": "github"
+    }
+  ],
+  "hero": {
+    "type": "video",
+    "src": "assets/projects/signed-frames/signed_ring.mp4",
+    "poster": "assets/projects/signed-frames/signed_ring.jpg",
+    "alt": "Animation comparing a six-qubit ring and the 3-sun graph: measuring X at three alternating sites yields product +1 on the ring and −1 when a triangle joins those sites."
+  },
+  "gallery": [
+    {
+      "type": "video",
+      "src": "assets/projects/signed-frames/signed_ring.mp4",
+      "poster": "assets/projects/signed-frames/signed_ring.jpg",
+      "alt": "Animation showing three-qubit correlations on a six-qubit ring (+1) versus the 3-sun graph (−1).",
+      "caption": "Three-qubit Pauli-X correlations distinguish the six-qubit ring (product +1) from the 3-sun graph (product −1) even though both have identical subset entanglement entropies."
+    }
+  ],
+  "thumb": "assets/projects/signed-frames/thumb.jpg"
+}

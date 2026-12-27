@@ -27,6 +27,7 @@ PICKS = {
     "deck": ("desktop.webp", (0, 0, 1016, 635), 0.5, 0.5),
     "wec": ("plant_comparison.jpg", (0, 30, 930, 570), 0.5, 0.5),
     "computer-use-stack": ("loop-diagram.jpg", (300, 90, 1100, 590), 0.5, 0.5),
+    "signed-frames": ("signed_ring.jpg", (0, 200, 1080, 875), 0.5, 0.5),
     "honesty-small": ("lies-removed.jpg", (378, 60, 1400, 699), 0.5, 0.5),
     "paper-reproductions": ("o3pd-accuracy.jpg", (440, 60, 1380, 648), 0.5, 0.5),
     "sinusoidal": ("battle.webp", (120, 40, 1320, 720), 0.5, 0.5),

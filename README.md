@@ -11,6 +11,7 @@ linking to my featured projects, experience, and skills.
 - **Waste Treatment Completion Company** — leading software engineer, senior capstone project ([project page](https://hlwa-portfolio.github.io/)).
 - **[AI Modeling for HIV Antibody Research](https://ancorro.github.io/esm3-banb/)** — ESM3 / LoRA / VAE course project with a full write-up.
 - **Deck — Multi-Agent Orchestration and Control Panel** — parallel LLM coding agents and a phone/desktop control panel for them ([code](https://github.com/Ancorro/deck)).
+- **How Pauli Signs Reduce Qubit Calibration for Graph States** — exact proof for the six-qubit ring (4 to 3 sites) and exhaustive search over 12,111 connected graphs (3,893 reduced, 32.14%) ([paper](https://github.com/Ancorro/public-research/blob/main/signed-frames/paper.pdf), [code](https://github.com/Ancorro/public-research/tree/main/signed-frames)).
 - **Reproducing Two 2026 ML Papers from the Text Alone** — order-only on-policy distillation (O3PD) and a fix for softmax and cross-entropy, rebuilt without the authors' code ([O3PD code](https://github.com/Ancorro/o3pd), [softmax code](https://github.com/Ancorro/softmax-fix)).
 
 ## Projects grid
