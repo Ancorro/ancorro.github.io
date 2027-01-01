@@ -18,7 +18,7 @@ class SiteNav extends HTMLElement {
                         <img class="nav-art" src="${root}assets/art/el_sueno_de_la_razon_produce_monstruos-huge.jpg" alt="">
                         <span class="nav-brand-text">
                             <strong>SCM</strong>
-                            <small>Steven Cleasby-Mayeda</small>
+                            <small>Steve Cleasby-Mayeda</small>
                         </span>
                     </a>
                     <div class="nav-menu">
@@ -56,7 +56,7 @@ class SiteNav extends HTMLElement {
                             <div class="nav-social-icons">
                                 <a href="https://github.com/Ancorro" class="nav-icon" target="_blank" rel="noopener" aria-label="GitHub: Ancorro">${NAV_ICONS.github}</a>
                                 <a href="https://linkedin.com/in/stevencm" class="nav-icon" target="_blank" rel="noopener" aria-label="LinkedIn: stevencm">${NAV_ICONS.linkedin}</a>
-                                <a href="mailto:steven.cleasby.mayeda@gmail.com" class="nav-icon nav-icon-mail" aria-label="Email Steven">${NAV_ICONS.mail}</a>
+                                <a href="mailto:steven.cleasby.mayeda@gmail.com" class="nav-icon nav-icon-mail" aria-label="Email Steve">${NAV_ICONS.mail}</a>
                             </div>
                             <div class="nav-emails">
                                 <a href="mailto:steven.cleasby.mayeda@gmail.com">steven.cleasby.mayeda@gmail.com</a>
