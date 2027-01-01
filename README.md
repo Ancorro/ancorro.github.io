@@ -1,15 +1,15 @@
-# ancorro.github.io
+# Portfolio
 
-Source for my personal portfolio home page, live at **[ancorro.github.io](https://ancorro.github.io/)**.
+Source for my personal portfolio home page, live at **[steven.cloud.run](https://steven.cloud.run/)**.
 
-A single static page (no build step — served verbatim via `.nojekyll`) introducing me and
+Cloud Run serves the static portfolio. GitHub Pages only redirects old links. The homepage introduces me,
 linking to my featured projects, experience, and skills.
 
 ## Linked projects
-- **[Parallel Logic Expert with Operator Routing](https://ancorro.github.io/logic-expert/)** — interactive project page ([code](https://github.com/Ancorro/logic-expert-public)).
+- **[Parallel Logic Expert with Operator Routing](https://steven.cloud.run/logic-expert/)** — interactive project page ([code](https://github.com/Ancorro/logic-expert-public)).
 - **Guidance — Agentic Field Technician Assistant** — 1st place, BeaverHacks 2026 ([code](https://github.com/ekanshArora123/beaverhacks2026)).
 - **Waste Treatment Completion Company** — leading software engineer, senior capstone project ([project page](https://hlwa-portfolio.github.io/)).
-- **[AI Modeling for HIV Antibody Research](https://ancorro.github.io/esm3-banb/)** — ESM3 / LoRA / VAE course project with a full write-up.
+- **[AI Modeling for HIV Antibody Research](https://steven.cloud.run/esm3-banb/)** — ESM3 / LoRA / VAE course project with a full write-up.
 - **Deck — Multi-Agent Orchestration and Control Panel** — parallel LLM coding agents and a phone/desktop control panel for them ([code](https://github.com/Ancorro/deck)).
 - **How Pauli Signs Reduce Qubit Calibration for Graph States** — exact proof for the six-qubit ring (4 to 3 sites) and exhaustive search over 12,111 connected graphs (3,893 reduced, 32.14%) ([paper](https://github.com/Ancorro/public-research/blob/main/signed-frames/paper.pdf), [code](https://github.com/Ancorro/public-research/tree/main/signed-frames)).
 - **Reproducing Two 2026 ML Papers from the Text Alone** — order-only on-policy distillation (O3PD) and a fix for softmax and cross-entropy, rebuilt without the authors' code ([O3PD code](https://github.com/Ancorro/o3pd), [softmax code](https://github.com/Ancorro/softmax-fix)).
