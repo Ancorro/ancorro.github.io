@@ -94,7 +94,7 @@ site-nav {
 
 .nav-menu {
     display: flex;
-    align-items: flex-end;
+    align-items: center;
     flex-wrap: wrap;
     justify-content: flex-end;
     column-gap: var(--nav-gap);
@@ -282,7 +282,7 @@ site-nav {
     }
 }
 
-@media (max-width: 1280px) and (min-width: 901px) {
+@media (max-width: 1050px) and (min-width: 901px) {
     .nav-menu {
         width: 100%;
         margin-left: 0;

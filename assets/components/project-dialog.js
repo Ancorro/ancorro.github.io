@@ -140,13 +140,14 @@
     window.addEventListener('hashchange', fromHash);
     fromHash();
 
-    // Filter chips: All / In progress / Finished.
     const chips = document.querySelectorAll('.filter-chip');
     chips.forEach((chip) => chip.addEventListener('click', () => {
         chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
         const f = chip.dataset.filter;
         document.querySelectorAll('.works-grid .work-media').forEach((card) => {
-            card.hidden = f !== 'all' && card.dataset.status !== f;
+            card.hidden = f === 'selected' ? !card.hasAttribute('data-selected') :
+                f !== 'all' && card.dataset.status !== f;
         });
     }));
+    document.querySelector('.filter-chip[aria-pressed="true"]')?.click();
 })();

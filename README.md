@@ -28,3 +28,4 @@ and embeds the data for `assets/components/project-dialog.js`.
 - `index.html` — the portfolio page
 - `index.css` — styles (Eggshell & Bitter-Orange theme)
 - `assets/images/favicon.png` — site icon
+Run `uv run tools/sync_research.py` to refresh the static paper list from Elk Rock AI before publishing. Run `uv run --with playwright python tools/check_portfolio.py` with Chrome installed to check the portfolio.

@@ -22,36 +22,12 @@ class SiteNav extends HTMLElement {
                         </span>
                     </a>
                     <div class="nav-menu">
-                        <div class="nav-section" aria-label="Research projects">
-                            <span class="nav-section-label">Research</span>
-                            <div class="nav-section-links">
-                                <a href="${root}logic-expert/" class="nav-local nav-local-stack">
-                                    Logic Expert
-                                    <small>Transformers Research</small>
-                                </a>
-                                <a href="${root}esm3-banb/" class="nav-local nav-local-stack">
-                                    ESM3 bnAb
-                                    <small>Foundation Models</small>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="nav-section" aria-label="Experience">
-                            <span class="nav-section-label">Experience</span>
-                            <div class="nav-section-links">
-                                <a href="https://hlwa-portfolio.github.io/" class="nav-local nav-local-stack nav-hanford" target="_blank" rel="noopener">
-                                    Hanford
-                                    <small>Nuclear Waste Vitrification</small>
-                                </a>
-                            </div>
-                        </div>
-                        <a href="${root}photography/" class="nav-local nav-local-stack">
-                            Photography
-                            <small>Gallery</small>
-                        </a>
-                        <a href="${root}assets/pdf/resume.pdf" class="nav-local nav-local-stack nav-resume" target="_blank" rel="noopener">
-                            Resume
-                            <small>PDF</small>
-                        </a>
+                        <a href="${root}#research" class="nav-local">Research</a>
+                        <a href="${root}#works" class="nav-local">Projects</a>
+                        <a href="https://www.elkrockai.com/" class="nav-local">Elk Rock AI</a>
+                        <a href="https://hlwa-portfolio.github.io/" class="nav-local" target="_blank" rel="noopener">Hanford</a>
+                        <a href="${root}photography/" class="nav-local">Photography</a>
+                        <a href="${root}assets/pdf/resume.pdf" class="nav-local nav-resume" target="_blank" rel="noopener">Resume</a>
                         <div class="nav-social" aria-label="Contact and profiles">
                             <div class="nav-social-icons">
                                 <a href="https://github.com/Ancorro" class="nav-icon" target="_blank" rel="noopener" aria-label="GitHub: Ancorro">${NAV_ICONS.github}</a>
