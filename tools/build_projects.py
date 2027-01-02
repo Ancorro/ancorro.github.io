@@ -35,7 +35,11 @@ def gallery_note(p):
     return " · ".join(parts)
 
 
+SELECTED = ("deck", "rlrobots", "guidance", "waste", "logic-expert", "esm3")
+
+
 def card(p, i):
+    selected = " data-selected" if p["slug"] in SELECTED else ""
     status = p.get("status", "done")
     badge = '<span class="badge-wip">In progress</span>' if status == "wip" else ""
     links = "".join(
@@ -45,7 +49,7 @@ def card(p, i):
     dates = " · ".join(s for s in (p.get("dates"), gallery_note(p)) if s)
     loading = "eager" if i < 3 else "lazy"
     return f"""
-                <article id="proj-{esc(p['slug'])}" class="work work-media" data-slug="{esc(p['slug'])}" data-status="{esc(status)}">
+                <article id="proj-{esc(p['slug'])}" class="work work-media" data-slug="{esc(p['slug'])}" data-status="{esc(status)}"{selected}>
                     <a class="card-figure frame" href="#{esc(p['slug'])}" aria-label="Open details: {esc(p['title'])}">
                         <img class="card-media" src="{esc(p['thumb'])}" alt="{esc(p.get('thumb_alt') or p['hero'].get('alt'))}" width="960" height="600" loading="{loading}">
                     </a>
@@ -74,7 +78,8 @@ def main():
                 if m.get(key) and not (ROOT / m[key]).exists():
                     sys.exit(f"{f.name}: missing {m[key]}")
         projects.append(p)
-    projects.sort(key=lambda p: (p.get("order", 100), p["title"]))
+    rank = {slug: i for i, slug in enumerate(SELECTED)}
+    projects.sort(key=lambda p: (rank.get(p["slug"], len(rank)), p.get("order", 100), p["title"]))
 
     cards = "".join(card(p, i) for i, p in enumerate(projects))
     payload = json.dumps(projects, ensure_ascii=False).replace("</", "<\\/")

@@ -1,13 +1,13 @@
 {
   "slug": "deck",
-  "title": "___ deck – Remote Control Distributed Agents",
+  "title": "Deck – A Control Panel for Coding Agents",
   "status": "wip",
   "dates": "Oct 2026 – present",
   "order": 3,
   "kicker": "Personal Project · AI Agents",
   "tools": "Python (aiohttp) · JavaScript · tmux · Rust (iroh peer-to-peer tunnel) · Go · Android (Capacitor) · Claude Code, Codex, OpenCode, Pi, Gemini (agy), ACP (Agent Client Protocol)",
   "tags": "Python · tmux · Rust",
-  "blurb": "A self-hosted control panel on each PC that lets a phone or desktop start, watch and steer coding agents across hosts; v0.9.0 adds plugins, custom interfaces, temporary cloud hosts and remote workspaces.",
+  "blurb": "I built Deck to manage coding agents across computers from my phone. Sessions keep running when I disconnect, so I can return to review changes and approve requests.",
   "long": [
     "Deck runs on each of my PCs (personal computers) and gives my phone or desktop browser a tab per agent session, supporting Claude Code, Codex, OpenCode, Pi, Gemini (agy) and generic ACP (Agent Client Protocol) agents. Each agent runs detached from Deck so closing the phone, losing signal or restarting Deck never stops it.",
     "Agents show up as a streaming chat rather than a raw terminal, with expandable tool calls, native question and permission buttons, a PC (personal computer) two-chat split view, a CodeMirror 6 Code and Git diff view with worktrees, a plugin system (including the shared agent Board and plugin web apps), agent-editable custom interfaces, and a Skills shelf. All my PCs join one Deck with no main host; the phone app fails over after 4 s, chats can move between hosts mid-conversation, and temporary cloud hosts and remote workspaces can be managed from the UI (user interface).",
